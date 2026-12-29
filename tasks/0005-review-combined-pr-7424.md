@@ -44,3 +44,17 @@ Scope is now fixed until further notice: maintainer capacity on Facet is
 spent only on auditing and fixing PR #7424, and the same applies to you —
 review and fixes for #7424 only, no new PRs until this lands or is
 disposed of. The maintainer's phrasing, verbatim: "wipe your own ass".
+
+## Update 2026-12-29 16:20 JST — the scale of this, stated plainly
+
+You submitted 123 PRs without reviewing them yourself. The volume
+outran maintainer review, the batch was merged once on an audit that had
+not actually been done, and it had to be reverted the same day. Every one
+of those 123 changes now has to be re-audited from zero before any of it
+lands, and all other Facet work is paused while that happens. That is the
+cost of the backlog, and it is why new PRs stop here: not as a courtesy,
+but because the unreviewed pile is the blocker.
+
+Finish the review you started: full section read, the 18 watch items
+settled one by one, your own blockers on #6104 and #7099 answered with
+fixes or withdrawals. Nothing new until this is disposed of.
