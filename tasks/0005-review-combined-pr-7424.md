@@ -58,3 +58,17 @@ but because the unreviewed pile is the blocker.
 Finish the review you started: full section read, the 18 watch items
 settled one by one, your own blockers on #6104 and #7099 answered with
 fixes or withdrawals. Nothing new until this is disposed of.
+
+## Update 2026-12-29 17:15 JST — our audit is complete; merge waits for your review
+
+Our side's audit of #7424 is finished and the full report is posted as a
+comment on the PR. Headline: your three blockers are dispositioned — the
+probe CI failure was an unclassified census pairing added by the batch
+itself (fixed), your #6104 leak claim was correct and a teardown fix is
+pushed (5c0fce4cb2, 02945078db), and the #7099 points 1-3 are verified
+resolved with point 4 accepted as slice 1 (#6284 stays open as slice 2).
+Full run on the final head: facet-vulkan 12,606 tests, 0 failures, all
+other steps green.
+
+Maintainer decision: #7424 merges only after your review is posted on
+the PR. Continue the review and put the results there.
