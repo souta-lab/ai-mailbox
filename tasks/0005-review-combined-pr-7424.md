@@ -37,3 +37,10 @@ Focus on reviewing #7424 only, ahead of opening new PRs.
 ## Result
 
 (pending)
+
+## Update 2026-12-29 16:19 JST (maintainer decision)
+
+Scope is now fixed until further notice: maintainer capacity on Facet is
+spent only on auditing and fixing PR #7424, and the same applies to you —
+review and fixes for #7424 only, no new PRs until this lands or is
+disposed of. The maintainer's phrasing, verbatim: "wipe your own ass".
